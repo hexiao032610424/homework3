@@ -1,0 +1,15 @@
+# ===== 系统垃圾 =====
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# === 本地工具脚本（自动添加，不要提交） ===
+push-to-github.ps1
+push-to-github.bat
+clean-build.ps1
+clean-build.bat
+set-author.ps1
+set-author.bat
+set-token.ps1
+set-token.bat
+push-config.ini
